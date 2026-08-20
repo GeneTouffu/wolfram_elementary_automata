@@ -1,5 +1,5 @@
-use std::env;
 use rand::random_bool;
+use std::env;
 // My terminal is in dark mode but so be it
 
 const WHITE: char = ' ';
@@ -29,10 +29,10 @@ fn generate_grid(rule_number: u8, rows: u32, columns: u32, random: bool) -> Vec<
         for i in 0..columns {
             grid[i as usize] = random_bool(0.75);
         }
-    }else{     
-    let middle: u32 = columns / 2;
-    grid[middle as usize] = true;
-}
+    } else {
+        let middle: u32 = columns / 2;
+        grid[middle as usize] = true;
+    }
 
     for y in 1..rows {
         for x in 0..columns {
